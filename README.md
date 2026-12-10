@@ -1,6 +1,6 @@
 # Userscripts
 
-Browser userscripts for [Tampermonkey](https://www.tampermonkey.net/).
+Browser userscripts for [Tampermonkey](https://www.tampermonkey.net/). Anyone can install them. This repo does not accept issues or pull requests.
 
 ## Scripts
 
