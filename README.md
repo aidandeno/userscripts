@@ -11,8 +11,12 @@ Browser userscripts for [Tampermonkey](https://www.tampermonkey.net/). Anyone ca
 
 ## Installing
 
-1. Install Tampermonkey in Chrome.
+1. Install [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) in Chrome.
 2. In `chrome://extensions`, open Tampermonkey's details and turn on "Allow User Scripts".
-3. Click a script's install link above and confirm in Tampermonkey.
+3. Click a script's install link above and click "Install" in Tampermonkey.
 
-Tampermonkey checks the script's `@updateURL` and installs a new copy when `@version` goes up.
+## Updates
+
+Scripts installed from the links above update themselves. Tampermonkey checks once a day by default and installs a new copy when the script's `@version` goes up. To update straight away, open the Tampermonkey menu and click "Check for userscript updates".
+
+A script pasted into the Tampermonkey editor by hand does not update. Delete it and use the install link instead.
