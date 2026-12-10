@@ -19,4 +19,4 @@ Browser userscripts for [Tampermonkey](https://www.tampermonkey.net/). Anyone ca
 
 Scripts installed from the links above update themselves. Tampermonkey checks once a day by default and installs a new copy when the script's `@version` goes up. To update straight away, open the Tampermonkey menu and click "Check for userscript updates".
 
-A script pasted into the Tampermonkey editor by hand does not update. Delete it and use the install link instead.
+If you pasted a script into the Tampermonkey editor by hand from an older copy without the `@updateURL` line, it will not update. Delete it and use the install link instead.
