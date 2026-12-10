@@ -17,6 +17,11 @@ Browser userscripts for [Tampermonkey](https://www.tampermonkey.net/). Anyone ca
 
 ## Updates
 
-Scripts installed from the links above update themselves. Tampermonkey checks once a day by default and installs a new copy when the script's `@version` goes up. To update straight away, open the Tampermonkey menu and click "Check for userscript updates".
+Tampermonkey installs new versions of a script automatically unless you turn this off. An automatic update runs code you have not reviewed, so turn it off after installing:
 
-If you pasted a script into the Tampermonkey editor by hand from an older copy without the `@updateURL` line, it will not update. Delete it and use the install link instead.
+1. Open the Tampermonkey dashboard and click the script's name.
+2. Open the script's "Settings" tab and untick "Check for updates".
+
+To update by hand, click the script's install link again. Tampermonkey shows the changes and asks you to confirm.
+
+To turn automatic updates back on, tick "Check for updates" again. Tampermonkey then checks once a day and installs a new copy when the script's `@version` goes up.
