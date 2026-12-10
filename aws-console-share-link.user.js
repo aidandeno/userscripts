@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         AWS console share link
 // @description  Adds a button to the AWS console top bar that copies an IAM Identity Center link to the current page, with the same account, role and region
-// @version      1.1
+// @version      1.2
 // @updateURL    https://raw.githubusercontent.com/aidandeno/userscripts/main/aws-console-share-link.user.js
 // @downloadURL  https://raw.githubusercontent.com/aidandeno/userscripts/main/aws-console-share-link.user.js
 // @match        https://console.aws.amazon.com/*
@@ -49,8 +49,9 @@
   function icon(d) {
     const ns = 'http://www.w3.org/2000/svg';
     const svg = document.createElementNS(ns, 'svg');
-    const attrs = { viewBox: '0 0 24 24', width: 20, height: 20, fill: 'none', stroke: 'currentColor',
-      'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
+    // 16px with a 1px line, to match the console's own top bar icons
+    const attrs = { viewBox: '0 0 24 24', width: 16, height: 16, fill: 'none', stroke: 'currentColor',
+      'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
     for (const [k, v] of Object.entries(attrs)) svg.setAttribute(k, v);
     const path = document.createElementNS(ns, 'path');
     path.setAttribute('d', d);
